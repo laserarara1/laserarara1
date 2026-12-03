@@ -1,6 +1,3 @@
-
-<img width="1385" height="652" alt="Frame 1 (2)" src="https://github.com/user-attachments/assets/d8e6af68-fa86-466a-bd6e-b529ab12b4fa" />
-<svg width="1385" height="652" viewBox="0 0 1385 652" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clip-path="url(#clip0_3_2)">
 <rect width="1385" height="652" fill="url(#paint0_linear_3_2)"/>
 <rect width="1385" height="7" fill="url(#paint1_linear_3_2)"/>
